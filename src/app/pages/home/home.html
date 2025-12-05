@@ -1,0 +1,11 @@
+<div class="container" *ngIf="experimentos.length > 0">
+  <div *ngFor="let exp of experimentos" class="card">
+    <h2>{{ exp.titulo }}</h2>
+    <p><strong>Objetivo:</strong> {{ exp.objetivo }}</p>
+    <p><strong>Procedimiento:</strong> {{ exp.procedimiento }}</p>
+    <p><strong>Resultado esperado:</strong> {{ exp.resultado_esperado }}</p>
+    <p><strong>Materiales:</strong> {{ exp.materiales.join(', ') }}</p>
+    <img [src]="exp.imagen" alt="Imagen del experimento">
+    <img [src]="exp.imagen_resultado" alt="Resultado del experimento">
+  </div>
+</div>

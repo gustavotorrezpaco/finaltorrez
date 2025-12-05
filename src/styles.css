@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --color-principal: #006600;
+  --color-secundario: #66CC66;
+  --color-fondo: #CCFFCC;
+}
+
+.dark-mode {
+  --color-principal: #003300;
+  --color-secundario: #004d00;
+  --color-fondo: #001a00;
+}
+
+body {
+  background: var(--color-fondo);
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
